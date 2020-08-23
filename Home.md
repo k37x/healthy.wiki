@@ -28,6 +28,10 @@ Should work on plenty of version's of Spigot, I just haven't gotten around to te
 
 * **/saturation** OR **/sat** [user] [amount 0-5] to set the player's saturation amount
 
+## Permissions
+
+Being that I envisioned this for use of testing things, permission's haven't been added yet. They will be added soon, please do **not** use this plugin on a production server.
+
 ## Download
 
 You can find the jar file for use on your Spigot server [here](https://github.com/k37x/healthy/releases/)
