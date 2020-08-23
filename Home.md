@@ -27,3 +27,7 @@ Should work on plenty of version's of Spigot, I just haven't gotten around to te
 * **/foodpoints** OR **/fp** [user] [amount 0-20] to set the player's foodpoint amount
 
 * **/saturation** OR **/sat** [user] [amount 0-5] to set the player's saturation amount
+
+## Download
+
+You can find the jar file for use on your Spigot server [here](https://github.com/k37x/healthy/releases/)
