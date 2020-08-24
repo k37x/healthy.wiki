@@ -30,7 +30,17 @@ Should work on plenty of version's of Spigot, I just haven't gotten around to te
 
 ## Permissions
 
-Being that I envisioned this for use of testing things, permission's haven't been added yet. They will be added soon, please do **not** use this plugin on a production server.
+* **healthy.hearts** - to set other player's hearts
+
+* **healthy.myhearts** - to set sender's hearts
+
+* **healthy.foodpoints** - to set other player's food points
+
+* **healthy.myfood** - to set sender's food points
+
+* **healthy.sat** - to set other player's saturation
+
+* **healthy.mysat** - to set sender's saturation
 
 ## Download
 
